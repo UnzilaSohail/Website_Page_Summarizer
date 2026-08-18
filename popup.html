@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Page Toolkit</h2>
+      <button id="settingsBtn" class="icon-btn" title="Settings">⚙</button>
+    </div>
+
+    <button id="darkModeBtn">🌙 Toggle Dark Mode</button>
+    <button id="summarizeBtn">📝 Summarize Page</button>
+
+    <div id="status"></div>
+
+    <div id="summaryBox" class="hidden">
+      <div class="summary-header">
+        <h3>Summary <span id="summarySource" class="source-tag"></span></h3>
+        <div>
+          <button id="copyBtn" class="link-btn">Copy</button>
+          <button id="saveBtn" class="link-btn">Save</button>
+        </div>
+      </div>
+      <p id="summaryText"></p>
+    </div>
+  </div>
+  <script src="docx.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
